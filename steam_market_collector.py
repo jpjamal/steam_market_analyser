@@ -84,6 +84,10 @@ class SteamMarketCollector:
 
     def _save_data(self, data):
         file_path = os.path.join(self.output_dir, "steam_market_data.json")
+        # Garante que a lista não seja vazia para não salvar um arquivo em branco
+        if not data:
+            print("Nenhum dado para salvar.")
+            return
         with open(file_path, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=4)
         print(f"Dados salvos em: {file_path}")

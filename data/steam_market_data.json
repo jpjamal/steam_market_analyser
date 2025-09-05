@@ -1,52 +1,502 @@
 [
     {
-        "name": "Dreams & Nightmares Case",
-        "price": 1.96,
-        "volume": 280111
+        "name": "Operation Breakout Weapon Case",
+        "price": 12.88,
+        "volume": 11098
     },
     {
-        "name": "Revolution Case",
-        "price": 0.55,
-        "volume": 282630
+        "name": "Sticker | Evil Geniuses (Holo) | Stockholm 2021",
+        "price": 148.76,
+        "volume": 142
     },
     {
-        "name": "Stockholm 2021 Legends Sticker Capsule",
-        "price": 5.11,
-        "volume": 6026
+        "name": "Gallery Case",
+        "price": 0.96,
+        "volume": 79394
     },
     {
-        "name": "Kilowatt Case",
-        "price": 0.53,
-        "volume": 491420
+        "name": "Glove Case",
+        "price": 17.95,
+        "volume": 19139
     },
     {
         "name": "Fracture Case",
-        "price": 0.49,
-        "volume": 443917
+        "price": 0.5,
+        "volume": 440349
+    },
+    {
+        "name": "Dreams & Nightmares Case",
+        "price": 2.0,
+        "volume": 280881
     },
     {
         "name": "Recoil Case",
-        "price": 0.39,
-        "volume": 401235
+        "price": 0.4,
+        "volume": 399257
+    },
+    {
+        "name": "Revolution Case",
+        "price": 0.58,
+        "volume": 281762
+    },
+    {
+        "name": "Kilowatt Case",
+        "price": 0.55,
+        "volume": 488423
     },
     {
         "name": "Fever Case",
         "price": 0.97,
-        "volume": 219250
+        "volume": 209566
     },
     {
-        "name": "Glove Case",
-        "price": 17.83,
-        "volume": 19217
+        "name": "AK-47 | Slate (Well-Worn)",
+        "price": 4.41,
+        "volume": 1734
     },
     {
-        "name": "Sticker | Evil Geniuses (Holo) | Stockholm 2021",
-        "price": 167.47,
-        "volume": 107
+        "name": "USP-S | Jawbreaker (Field-Tested)",
+        "price": 7.59,
+        "volume": 681
     },
     {
-        "name": "Gallery Case",
+        "name": "USP-S | Printstream (Minimal Wear)",
+        "price": 72.76,
+        "volume": 98
+    },
+    {
+        "name": "Soldier | Phoenix",
+        "price": 12.66,
+        "volume": 231
+    },
+    {
+        "name": "AK-47 | Head Shot (Well-Worn)",
+        "price": 6.64,
+        "volume": 423
+    },
+    {
+        "name": "Glock-18 | Shinobu (Minimal Wear)",
+        "price": 11.17,
+        "volume": 231
+    },
+    {
+        "name": "MP9 | Deadly Poison (Minimal Wear)",
+        "price": 0.92,
+        "volume": 161
+    },
+    {
+        "name": "2020 RMR Legends",
+        "price": 0.42,
+        "volume": 19859
+    },
+    {
+        "name": "Sticker | OG (Holo) | 2020 RMR",
+        "price": 0.6,
+        "volume": 1167
+    },
+    {
+        "name": "Sticker | Team Spirit (Holo) | Austin 2025",
+        "price": 5.29,
+        "volume": 277
+    },
+    {
+        "name": "USP-S | Jawbreaker (Minimal Wear)",
+        "price": 12.38,
+        "volume": 319
+    },
+    {
+        "name": "UMP-45 | Crimson Foil (Field-Tested)",
+        "price": 6.59,
+        "volume": 133
+    },
+    {
+        "name": "AK-47 | Elite Build (Minimal Wear)",
+        "price": 3.1,
+        "volume": 1973
+    },
+    {
+        "name": "SSG 08 | Mainframe 001 (Minimal Wear)",
+        "price": 0.12,
+        "volume": 3985
+    },
+    {
+        "name": "AWP | Phobos (Minimal Wear)",
+        "price": 2.73,
+        "volume": 864
+    },
+    {
+        "name": "USP-S | Cortex (Minimal Wear)",
+        "price": 6.75,
+        "volume": 250
+    },
+    {
+        "name": "AK-47 | Searing Rage (Well-Worn)",
+        "price": 3.88,
+        "volume": 588
+    },
+    {
+        "name": "Rezan The Ready | Sabre",
+        "price": 19.32,
+        "volume": 388
+    },
+    {
+        "name": "UMP-45 | K.O. Factory (Field-Tested)",
+        "price": 4.26,
+        "volume": 586
+    },
+    {
+        "name": "Sticker | TYLOO (Foil) | Austin 2025",
+        "price": 1.27,
+        "volume": 589
+    },
+    {
+        "name": "Sawed-Off | Analog Input (Minimal Wear)",
+        "price": 1.5,
+        "volume": 1482
+    },
+    {
+        "name": "Charm | Pinch O' Salt",
+        "price": 0.54,
+        "volume": 2153
+    },
+    {
+        "name": "Charm | Big Kev",
+        "price": 0.49,
+        "volume": 2964
+    },
+    {
+        "name": "StatTrak™ M4A1-S | Emphorosaur-S (Field-Tested)",
+        "price": 2.42,
+        "volume": 908
+    },
+    {
+        "name": "AWP | Black Nile (Minimal Wear)",
+        "price": 4.65,
+        "volume": 247
+    },
+    {
+        "name": "AK-47 | VariCamo Grey (Field-Tested)",
+        "price": 0.29,
+        "volume": 2512
+    },
+    {
+        "name": "MP7 | Anodized Navy (Factory New)",
+        "price": 2.39,
+        "volume": 873
+    },
+    {
+        "name": "SG 553 | Damascus Steel (Field-Tested)",
+        "price": 0.57,
+        "volume": 1996
+    },
+    {
+        "name": "Anubis Collection Package",
+        "price": 1.99,
+        "volume": 3001
+    },
+    {
+        "name": "Music Kit | TWERL and Ekko & Sidetrack, Under Bright Lights",
+        "price": 12.02,
+        "volume": 164
+    },
+    {
+        "name": "USP-S | Cyrex (Field-Tested)",
+        "price": 1.38,
+        "volume": 1277
+    },
+    {
+        "name": "Desert Eagle | Heat Treated (Well-Worn)",
+        "price": 1.3,
+        "volume": 2901
+    },
+    {
+        "name": "SCAR-20 | Carbon Fiber (Factory New)",
+        "price": 0.73,
+        "volume": 1622
+    },
+    {
+        "name": "Charm | Whittle Knife",
+        "price": 0.41,
+        "volume": 3984
+    },
+    {
+        "name": "AK-47 | Safety Net (Minimal Wear)",
+        "price": 4.73,
+        "volume": 420
+    },
+    {
+        "name": "Glock-18 | Neo-Noir (Field-Tested)",
+        "price": 17.07,
+        "volume": 65
+    },
+    {
+        "name": "Desert Eagle | Mulberry (Battle-Scarred)",
+        "price": 7.91,
+        "volume": 106
+    },
+    {
+        "name": "AWP | Chrome Cannon (Well-Worn)",
+        "price": 22.27,
+        "volume": 121
+    },
+    {
+        "name": "Sticker | Health (Gold)",
+        "price": 17.67,
+        "volume": 12
+    },
+    {
+        "name": "Sticker | Incineration (Holo)",
+        "price": 4.92,
+        "volume": 53
+    },
+    {
+        "name": "MAC-10 | Sakkaku (Field-Tested)",
+        "price": 0.7,
+        "volume": 3324
+    },
+    {
+        "name": "SG 553 | Anodized Navy (Factory New)",
+        "price": 2.42,
+        "volume": 1097
+    },
+    {
+        "name": "Glock-18 | Moonrise (Minimal Wear)",
+        "price": 1.43,
+        "volume": 744
+    },
+    {
+        "name": "M4A1-S | VariCamo (Minimal Wear)",
+        "price": 1.61,
+        "volume": 660
+    },
+    {
+        "name": "Charm | Glamour Shot",
+        "price": 2.66,
+        "volume": 491
+    },
+    {
+        "name": "XM1014 | Gum Wall Camo (Field-Tested)",
+        "price": 0.34,
+        "volume": 735
+    },
+    {
+        "name": "P2000 | Wicked Sick (Field-Tested)",
+        "price": 1.57,
+        "volume": 1865
+    },
+    {
+        "name": "StatTrak™ P90 | Wave Breaker (Field-Tested)",
+        "price": 0.99,
+        "volume": 167
+    },
+    {
+        "name": "Sticker | Fluxo (Holo) | Paris 2023",
+        "price": 2.64,
+        "volume": 698
+    },
+    {
+        "name": "Austin 2025 Contenders Autograph Capsule",
+        "price": 0.28,
+        "volume": 5643
+    },
+    {
+        "name": "P250 | Sand Dune (Battle-Scarred)",
+        "price": 0.04,
+        "volume": 6708
+    },
+    {
+        "name": "M4A4 | Desolate Space (Well-Worn)",
+        "price": 9.9,
+        "volume": 99
+    },
+    {
+        "name": "P250 | See Ya Later (Field-Tested)",
+        "price": 4.57,
+        "volume": 106
+    },
+    {
+        "name": "SSG 08 | Blush Pour (Minimal Wear)",
+        "price": 4.15,
+        "volume": 253
+    },
+    {
+        "name": "Sawed-Off | Amber Fade (Factory New)",
+        "price": 2.66,
+        "volume": 337
+    },
+    {
+        "name": "P90 | Wave Breaker (Field-Tested)",
+        "price": 0.47,
+        "volume": 1014
+    },
+    {
+        "name": "Five-SeveN | Silver Quartz (Factory New)",
+        "price": 2.18,
+        "volume": 497
+    },
+    {
+        "name": "FAMAS | Decommissioned (Minimal Wear)",
+        "price": 0.4,
+        "volume": 90
+    },
+    {
+        "name": "Music Kit | AWOLNATION, I Am",
+        "price": 5.21,
+        "volume": 177
+    },
+    {
+        "name": "Music Kit | Adam Beyer, Red Room",
+        "price": 10.24,
+        "volume": 73
+    },
+    {
+        "name": "StatTrak™ Glock-18 | Block-18 (Field-Tested)",
+        "price": 2.31,
+        "volume": 394
+    },
+    {
+        "name": "USP-S | Black Lotus (Field-Tested)",
+        "price": 2.01,
+        "volume": 679
+    },
+    {
+        "name": "P250 | Nevermore (Minimal Wear)",
+        "price": 1.45,
+        "volume": 235
+    },
+    {
+        "name": "M249 | Gator Mesh (Field-Tested)",
+        "price": 0.19,
+        "volume": 952
+    },
+    {
+        "name": "P90 | Wave Breaker (Minimal Wear)",
+        "price": 1.19,
+        "volume": 386
+    },
+    {
+        "name": "AK-47 | Wintergreen (Battle-Scarred)",
+        "price": 1.63,
+        "volume": 536
+    },
+    {
+        "name": "USP-S | Bleeding Edge (Field-Tested)",
+        "price": 8.99,
+        "volume": 244
+    },
+    {
+        "name": "Tec-9 | Ice Cap (Field-Tested)",
+        "price": 0.54,
+        "volume": 105
+    },
+    {
+        "name": "Sticker | mzinho (Holo) | Copenhagen 2024",
+        "price": 0.54,
+        "volume": 91
+    },
+    {
+        "name": "Sticker | Heroic (Holo) | 2020 RMR",
+        "price": 0.26,
+        "volume": 6964
+    },
+    {
+        "name": "Galil AR | Connexion (Field-Tested)",
+        "price": 0.35,
+        "volume": 3950
+    },
+    {
+        "name": "AWP | Safari Mesh (Field-Tested)",
+        "price": 0.15,
+        "volume": 11163
+    },
+    {
+        "name": "M4A4 | Naval Shred Camo (Field-Tested)",
+        "price": 0.35,
+        "volume": 899
+    },
+    {
+        "name": "M4A4 | Magnesium (Minimal Wear)",
+        "price": 1.1,
+        "volume": 504
+    },
+    {
+        "name": "StatTrak™ Sawed-Off | Kiss♥Love (Field-Tested)",
+        "price": 6.03,
+        "volume": 111
+    },
+    {
+        "name": "Glock-18 | Moonrise (Factory New)",
+        "price": 3.31,
+        "volume": 360
+    },
+    {
+        "name": "StatTrak™ M4A4 | Griffin (Field-Tested)",
+        "price": 7.75,
+        "volume": 115
+    },
+    {
+        "name": "Desert Eagle | Light Rail (Minimal Wear)",
+        "price": 2.64,
+        "volume": 233
+    },
+    {
+        "name": "Sticker | VINI (Holo) | Antwerp 2022",
+        "price": 7.47,
+        "volume": 31
+    },
+    {
+        "name": "Sticker | iM (Foil) | Austin 2025",
+        "price": 1.0,
+        "volume": 141
+    },
+    {
+        "name": "UMP-45 | Facility Dark (Factory New)",
+        "price": 0.06,
+        "volume": 21458
+    },
+    {
+        "name": "AK-47 | Uncharted (Minimal Wear)",
+        "price": 0.82,
+        "volume": 3428
+    },
+    {
+        "name": "Desert Eagle | Urban Rubble (Minimal Wear)",
+        "price": 1.29,
+        "volume": 307
+    },
+    {
+        "name": "M4A4 | Magnesium (Field-Tested)",
+        "price": 0.4,
+        "volume": 1265
+    },
+    {
+        "name": "M4A4 | Sheet Lightning (Field-Tested)",
+        "price": 5.84,
+        "volume": 441
+    },
+    {
+        "name": "MAG-7 | Resupply (Minimal Wear)",
+        "price": 0.12,
+        "volume": 965
+    },
+    {
+        "name": "Sticker | ENCE (Holo) | Berlin 2019",
+        "price": 1.06,
+        "volume": 232
+    },
+    {
+        "name": "Sticker | Tamara",
         "price": 0.95,
-        "volume": 82952
+        "volume": 525
+    },
+    {
+        "name": "Souvenir Charm | Austin 2025 Highlight | bLitz Triple Kill vs Vitality",
+        "price": 0.32,
+        "volume": 33
+    },
+    {
+        "name": "Sticker | Falcons | Austin 2025",
+        "price": 0.08,
+        "volume": 889
     }
 ]
